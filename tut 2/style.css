@@ -1,0 +1,11 @@
+h1{
+    color: #BA28E3;
+}
+p{
+    color: rgb(30, 205, 213);
+}
+.my-container {
+    height: 100vh;
+   background-color:pink ;
+   text-align: center;
+}
