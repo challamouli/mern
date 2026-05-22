@@ -1,0 +1,18 @@
+.box{
+    border-color: red;
+    border-width:spx ;
+    border-style: solid;
+    text-align: center;
+    height: 70vh;
+    width: 40vw;
+    padding: 200px;
+    margin: 50px;
+
+}
+.heading{
+    display: block;
+    border-color: blue;
+    border-width: 18px;
+    border-style: solid;
+    padding-top: 20px;
+}
